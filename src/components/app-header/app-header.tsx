@@ -1,8 +1,6 @@
 import { AppHeaderUI } from '@ui';
 
-export const AppHeader = (): React.JSX.Element => {
-  /* TODO: Получите имя пользователя из хранилища */
-  const userName = undefined;
-
-  return <AppHeaderUI userName={userName} />;
-};
+import { useSelector } from '@services/store';
+export const AppHeader = (): React.JSX.Element => (
+  <AppHeaderUI userName={useSelector((state) => state.user.user?.name)} />
+);
