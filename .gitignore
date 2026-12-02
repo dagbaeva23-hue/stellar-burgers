@@ -27,6 +27,10 @@ storybook-static
 
 playwright-report
 test-results
+cypress/screenshots
+cypress/videos
+coverage
+*.zip
 *storybook.log
 
 # Local env
