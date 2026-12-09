@@ -1,12 +1,16 @@
+import { logout } from '@slices/userSlice';
 import { ProfileMenuUI } from '@ui';
-import { useLocation } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 
+import { useDispatch } from '@services/store';
 export const ProfileMenu = (): React.JSX.Element => {
   const { pathname } = useLocation();
-
+  const navigate = useNavigate();
+  const dispatch = useDispatch();
   const handleLogout = (): void => {
-    // TODO: Разлогинить пользователя
+    void dispatch(logout()).finally(() => {
+      void navigate('/login');
+    });
   };
-
   return <ProfileMenuUI handleLogout={handleLogout} pathname={pathname} />;
 };
