@@ -19,9 +19,9 @@ export const BurgerConstructorUI = ({
   onOrderClick,
   closeOrderModal,
 }: BurgerConstructorUIProps): React.JSX.Element => (
-  <section className={styles.burger_constructor}>
+  <section className={styles.burger_constructor} data-cy="constructor">
     {constructorItems.bun ? (
-      <div className={`${styles.element} mb-4 mr-4`}>
+      <div className={`${styles.element} mb-4 mr-4`} data-cy="constructor-bun-top">
         <ConstructorElement
           type="top"
           isLocked
@@ -56,7 +56,7 @@ export const BurgerConstructorUI = ({
       )}
     </ul>
     {constructorItems.bun ? (
-      <div className={`${styles.element} mt-4 mr-4`}>
+      <div className={`${styles.element} mt-4 mr-4`} data-cy="constructor-bun-bottom">
         <ConstructorElement
           type="bottom"
           isLocked
@@ -77,9 +77,11 @@ export const BurgerConstructorUI = ({
         <p className={`text ${styles.text} mr-2`}>{price}</p>
         <CurrencyIcon type="primary" />
       </div>
-      <Button htmlType="button" type="primary" size="large" onClick={onOrderClick}>
-        Оформить заказ
-      </Button>
+      <div data-cy="order-button">
+        <Button htmlType="button" type="primary" size="large" onClick={onOrderClick}>
+          Оформить заказ
+        </Button>
+      </div>
     </div>
 
     {orderRequest && (
