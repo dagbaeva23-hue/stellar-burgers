@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "data": [
+    {
+      "_id": "bun-1",
+      "name": "Тестовая булка",
+      "type": "bun",
+      "proteins": 10,
+      "fat": 8,
+      "carbohydrates": 20,
+      "calories": 180,
+      "price": 125,
+      "image": "https://example.test/bun.png",
+      "image_large": "https://example.test/bun-large.png",
+      "image_mobile": "https://example.test/bun-mobile.png"
+    },
+    {
+      "_id": "main-1",
+      "name": "Тестовая котлета",
+      "type": "main",
+      "proteins": 20,
+      "fat": 12,
+      "carbohydrates": 5,
+      "calories": 220,
+      "price": 250,
+      "image": "https://example.test/main.png",
+      "image_large": "https://example.test/main-large.png",
+      "image_mobile": "https://example.test/main-mobile.png"
+    },
+    {
+      "_id": "sauce-1",
+      "name": "Тестовый соус",
+      "type": "sauce",
+      "proteins": 2,
+      "fat": 4,
+      "carbohydrates": 7,
+      "calories": 60,
+      "price": 50,
+      "image": "https://example.test/sauce.png",
+      "image_large": "https://example.test/sauce-large.png",
+      "image_mobile": "https://example.test/sauce-mobile.png"
+    }
+  ]
+}
